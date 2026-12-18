@@ -1,0 +1,38 @@
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Generated cleaning runs (never commit runtime data or logs)
+/app/output/
+/app/work/
+/out/
+/output/
+/outputs/
+/work/
+/reference/
+*.tmp
+*.bak
+*.orig
+
+# Local secrets / editor / OS metadata
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
