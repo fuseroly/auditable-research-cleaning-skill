@@ -4,7 +4,7 @@
 
 入口：[`SKILL.md`](SKILL.md)
 
-公开仓库：见提交根目录 `GITHUB_URL.txt`（待用户推送后写入实际可匿名访问的链接）。
+公开仓库：<https://github.com/fuseroly/auditable-research-cleaning-skill>（作品位于仓库根目录；链接已匿名核验，另见 `GITHUB_URL.txt`）。
 
 ## 好任务
 

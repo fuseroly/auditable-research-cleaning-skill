@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
+.cache/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -15,6 +16,15 @@ htmlcov/
 venv/
 env/
 
+# Python packaging / build / notebook / site artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+.ipynb_checkpoints/
+node_modules/
+site/
+
 # Generated cleaning runs (never commit runtime data or logs)
 /app/output/
 /app/work/
@@ -26,11 +36,16 @@ env/
 *.tmp
 *.bak
 *.orig
+*.swp
+*.swo
+*~
 
 # Local secrets / editor / OS metadata
 .env
 .env.*
 !.env.example
+.playground/
+.ipython/
 .idea/
 .vscode/
 .DS_Store
